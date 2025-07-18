@@ -20,3 +20,5 @@ Troubleshooting: Consult the XMRig documentation and online communities (like th
 Note: CPU mining is a resource-intensive process. Be aware of the potential for increased electricity consumption and component wear when running mining operations. Always do your own research to determine if mining is a viable and desirable endeavor for your situation.
 
 ccminer is an open-source project for CUDA compatible GPUs (nVidia). The project is compatible with both Linux and Windows platforms. This site is intended to share cryptocurrencies mining tools you can trust. Available open-source binaries will be compiled and signed by us.
+
+Other Mining Software: Software like CGMiner, BFGMiner, MultiMiner, and Awesome Miner are compatible with ASIC miners and other hardware for mining various cryptocurrencies, including Roemer.
