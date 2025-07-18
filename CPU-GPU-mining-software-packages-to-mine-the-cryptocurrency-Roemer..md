@@ -5,7 +5,9 @@ Download XMRig: Obtain the appropriate version of XMRig from the [official GitHu
 
 Extract the archive: Extract the downloaded files to a location of your choice.
 
-Configure XMRig: The most flexible method is editing the config.json file in the XMRig directory using a text editor (not a word processor). In the "pools" section, define the pool address, your wallet address for the chosen coin, and the algorithm (e.g., "rx/0" for RandomX), [notes Coin Bureau](https://www.google.com/url?sa=i&source=web&rct=j&url=https://coinbureau.com/mining/monero-guide-cpu-randomx/&ved=2ahUKEwis3Lj3sseOAxW3TTABHXJyKnsQy_kOegQIABAZ&opi=89978449&cd&psig=AOvVaw2Y5N4cgfoQTzvghGiwwQcs&ust=1752962125106000). You may also need to adjust CPU-related settings in the cpu and randomx objects, setting the percentage of threads you want to use.
+Configure XMRig: The most flexible method is editing the config.json file in the XMRig directory using a text editor (not a word processor). 
+
+In the "pools" section, define the pool address, your wallet address for the chosen coin, and the algorithm (e.g., "rx/0" for RandomX), [notes Coin Bureau](https://www.google.com/url?sa=i&source=web&rct=j&url=https://coinbureau.com/mining/monero-guide-cpu-randomx/&ved=2ahUKEwis3Lj3sseOAxW3TTABHXJyKnsQy_kOegQIABAZ&opi=89978449&cd&psig=AOvVaw2Y5N4cgfoQTzvghGiwwQcs&ust=1752962125106000). You may also need to adjust CPU-related settings in the cpu and randomx objects, setting the percentage of threads you want to use.
 
 Handle potential security warnings: Your antivirus software might flag XMRig as malware because it's often used maliciously. If you trust the source and intend to use it for legitimate mining on your own computer, you can add it to your antivirus whitelist.
 
