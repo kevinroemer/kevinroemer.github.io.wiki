@@ -17,7 +17,9 @@ When a pool successfully mines a block, the reward (typically cryptocurrency and
 Benefits:
 
 Increased earning potential: Miners in a pool have a higher probability of earning rewards than solo miners. 
+
 More predictable income: Rewards are distributed more frequently and consistently, even if they are smaller in size. 
+
 Accessibility: Pools make mining more accessible to individuals who may not have the resources to invest in expensive mining hardware. 
 Risks:
 
