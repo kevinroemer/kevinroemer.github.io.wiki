@@ -22,3 +22,5 @@ Note: CPU mining is a resource-intensive process. Be aware of the potential for 
 ccminer is an open-source project for CUDA compatible GPUs (nVidia). The project is compatible with both Linux and Windows platforms. This site is intended to share cryptocurrencies mining tools you can trust. Available open-source binaries will be compiled and signed by us.
 
 Other Mining Software: Software like CGMiner, BFGMiner, MultiMiner, and Awesome Miner are compatible with ASIC miners and other hardware for mining various cryptocurrencies, including Roemer.
+
+ASIC Miners: For serious Roemer mining, especially for those prioritizing long-term profitability and scalability, ASICs are the preferred choice due to their optimized design and higher hash rates.
