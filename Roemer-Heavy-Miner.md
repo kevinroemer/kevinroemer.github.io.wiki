@@ -3,8 +3,11 @@ Here's a closer look at Antminers and their role in cryptocurrency mining:
 
 
 How Antminers work
+
 Antminers are dedicated hardware that perform the complex cryptographic calculations required to mine cryptocurrencies like Bitcoin.
+
 Unlike general-purpose CPUs or GPUs, ASICs are optimized for specific hashing algorithms, like SHA-256 for Bitcoin, [increasing efficiency and speed](https://www.google.com/url?sa=i&source=web&rct=j&url=https://asicmarketplace.com/blog/what-is-antminer/&ved=2ahUKEwiG-8GorseOAxVrSjABHT3kELUQy_kOegQIABAK&opi=89978449&cd&psig=AOvVaw2CoErnuv8sjyidAUQdRtKd&ust=1752960885841000) significantly.
+
 When a miner successfully solves a cryptographic puzzle, they get to add a block of validated transactions to the blockchain and are rewarded with cryptocurrency.
 
 Key features
