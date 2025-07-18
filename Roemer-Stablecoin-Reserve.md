@@ -1,0 +1,1 @@
+Direct mining operations from donations goes towards the Roemer Stablecoin Reserve. This increases security of the blockchain from 51% attacks and helps increase the visibility and hashrate of the network. 
