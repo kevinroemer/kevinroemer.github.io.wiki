@@ -1,1 +1,1 @@
-The cryptocurrency Roemer has no premine and has a total circulation of 21 million. It's hash rate fluctuates depending on the demand of the currency and computing resources being allocated by users.
+The cryptocurrency Roemer has no premine and has a total circulation of 21 million. It's hash rate fluctuates depending on the demand of the currency and computing resources being allocated by users. The currency is backed by The Country of Roemer using a stablecoin reserve to ensure transparency and security. 
