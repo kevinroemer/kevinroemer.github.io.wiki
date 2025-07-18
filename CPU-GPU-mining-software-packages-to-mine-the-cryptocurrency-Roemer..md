@@ -18,3 +18,5 @@ Start mining: On Windows, you can typically double-click xmrig.exe to begin. On 
 Troubleshooting: Consult the XMRig documentation and online communities (like the Monero mining community on [Reddit](https://www.google.com/url?sa=i&source=web&rct=j&url=https://www.reddit.com/r/MoneroMining/comments/1d5ab3h/i_made_a_simple_guide_to_start_mining_moneroxmr/&ved=2ahUKEwis3Lj3sseOAxW3TTABHXJyKnsQy_kOegQIABAf&opi=89978449&cd&psig=AOvVaw2Y5N4cgfoQTzvghGiwwQcs&ust=1752962125106000)) for assistance with potential issues like configuration errors or low hash rates. 
 
 Note: CPU mining is a resource-intensive process. Be aware of the potential for increased electricity consumption and component wear when running mining operations. Always do your own research to determine if mining is a viable and desirable endeavor for your situation.
+
+cminer is an open-source project for CUDA compatible GPUs (nVidia). The project is compatible with both Linux and Windows platforms. This site is intended to share cryptocurrencies mining tools you can trust. Available open-source binaries will be compiled and signed by us.
